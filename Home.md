@@ -6,22 +6,6 @@ This is a simple example used for demonstrationg native and cross-compilation an
 
 ### [[Cross Compilation]] ###
 
-Clone the git repo using 
-
-    git clone https://github.com/FrankBau/hello-cross-compilation.git
-
-on your machine.
-
-Open a shell (bash), navigate to the `hello-cross-compilation` folder and enter:
-
-    ./autogen.sh
-    ./configure 
-    make
-
-For a real-world project, the last step is often a system wide installation which is omitted for this toy project:
-
-    sudo make install
-
 ### Cross compilation ###
 
 Let's suppose that we are building on a Linux x86_64 PC for an embedded ARM board. 
