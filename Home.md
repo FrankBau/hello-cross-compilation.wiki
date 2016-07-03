@@ -6,7 +6,9 @@ This is a simple example used for demonstrationg native and cross-compilation an
 
 ### [[Cross Compilation]] ###
 
-## [[Adding Dependencies]] ##
+### [[Adding Dependencies]] ###
+
+### [[Writing a bitbake Recipe]] ###
 
 ## Further Reading ##
 
