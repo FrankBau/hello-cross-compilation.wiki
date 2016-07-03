@@ -21,11 +21,12 @@ A bitbake recipe `hello-cross-compilation_1.0.bb` could simply look like:
 
     inherit autotools pkgconfig
 
-The folder structure could be (using https://github.com/FrankBau/meta-marsboard-bsp as the Yocto layer)
+Using <https://github.com/FrankBau/meta-marsboard-bsp> as the Yocto layer, the folder structure could be
 
     meta-marsboard-bsp/
     ├── recipes-app
     │   ├── hello-cross-compilation
+    │   │   ├── hello-cross-compilation_1.0.bb
     │   │   ├── hello-cross-compilation
     │   │   │   ├── autogen.sh
     │   │   │   ├── configure.ac
@@ -35,7 +36,7 @@ The folder structure could be (using https://github.com/FrankBau/meta-marsboard-
     │   │   │   └── src
     │   │   │       ├── hello.c
     │   │   │       └── Makefile.am
-    │   │   ├── hello-cross-compilation_1.0.bb
+ 
 
 
 
