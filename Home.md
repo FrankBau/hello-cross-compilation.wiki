@@ -1,10 +1,10 @@
 ## What is this repository for? ##
 
-a minimalistic "hello world" project which can be compiled and cross-compiled on many platforms
+This is a simple example used for demonstrationg native and cross-compilation and integration into a bitbake recipe.
 
-## How do I get set up? ##
+### [Native Compilation] ###
 
-### Simple native compilation ###
+### [Cross Compilation] ###
 
 Clone the git repo using 
 
@@ -27,8 +27,7 @@ For a real-world project, the last step is often a system wide installation whic
 Let's suppose that we are building on a Linux x86_64 PC for an embedded ARM board. 
 For testing, a Yocto project for the MarS Board was used, see https://github.com/FrankBau/meta-marsboard-bsp.
 
-The first step, `autogen`, is executed as usual. Then, the file name of the cross-compiler together with some of its core options is 
-defined for `CC` and exported. Note the `--sysroot=` option which points to a folder where the include files and libraries for the embedded ARM board are.
+The first step, `autogen`, is executed as usual. Then, the file name of the cross-compiler together with some of its core options is defined for `CC` and exported. Note the `--sysroot=` option which points to a folder where the include files and libraries for the embedded ARM board are.
 Next the `PATH` environment variable is extended to find the cross compiler.
 
 For cross-compilation, `configure` is called with two options: 
@@ -45,13 +44,12 @@ Finding the correct compiler options and `--build` and `--host` strings can be s
 In our example, the cross-compiling toolchain was created by a Yocto bitbake command, see 
 http://www.yoctoproject.org/docs/latest/adt-manual/adt-manual.html#optionally-building-a-toolchain-installer and then installed on the Linux PC.
 
-Note also, that there are much more environment variables besides `CC` which may be or must be specified for more complex projects. 
-When using Yocto/bitbake, you may open a devshell (`bitbake -c devshell core-image-minimal-marsboard`) and check the environment
+Note also, that there are much more environment variables besides `CC` which may be or must be specified for more complex projects. When using Yocto/bitbake, you may open a devshell (`bitbake -c devshell core-image-minimal-marsboard`) and check the environment
 like this:
 
     printenv | grep arm-angstrom-linux-gnueabi
 
-## Adding Dependencies ##
+## [Adding Dependencies] ##
 
 Let's say your program requires OpenCV. 
 
@@ -65,7 +63,7 @@ The first line enables the C++ compiler and the second line obviously declares t
 in the src/Makefile.am add two lines:
 
     AM_CPPFLAGS = $(OPENCV_CFLAGS)
-    hello_LDADD = $OPENCV_LIBS)
+    hello_LDADD = $(OPENCV_LIBS)
 
 ## Further Reading ##
 
