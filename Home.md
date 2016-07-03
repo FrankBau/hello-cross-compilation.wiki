@@ -2,9 +2,9 @@
 
 This is a simple example used for demonstrationg native and cross-compilation and integration into a bitbake recipe.
 
-### [Native Compilation] ###
+### [[Native Compilation]] ###
 
-### [Cross Compilation] ###
+### [[Cross Compilation]] ###
 
 Clone the git repo using 
 
