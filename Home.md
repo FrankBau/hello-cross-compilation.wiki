@@ -1,3 +1,7 @@
+## What is this repository for? ##
+
+a minimalistic "hello world" project which can be compiled and cross-compiled on many platforms
+
 ## How do I get set up? ##
 
 ### Simple native compilation ###
